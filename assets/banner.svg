@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 50% { opacity: .35; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#151b2b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".85" cy=".2" r=".6">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#2f81f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)" opacity=".55"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+
+  <!-- window controls -->
+  <circle cx="34" cy="32" r="6" fill="#ff5f57"/>
+  <circle cx="54" cy="32" r="6" fill="#febc2e"/>
+  <circle cx="74" cy="32" r="6" fill="#28c840"/>
+
+  <!-- left: prompt + name -->
+  <text x="64" y="108" class="mono" font-size="22" fill="#7ee787">~/2junhee07 <tspan fill="#8b949e">$</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
+  <text x="64" y="184" class="sans" font-size="66" font-weight="700" fill="#e6edf3">이준희</text>
+  <text x="64" y="232" class="sans" font-size="26" fill="#8b949e">필요한 도구는 직접 만들어 씁니다<tspan class="cursor" fill="#2f81f7"> ▍</tspan></text>
+
+  <!-- right: project status panel -->
+  <g transform="translate(720 78)">
+    <rect width="416" height="150" rx="10" fill="#0d1117" fill-opacity=".7" stroke="#30363d"/>
+    <text x="24" y="38" class="mono" font-size="15" fill="#8b949e">PROJECT</text>
+    <text x="300" y="38" class="mono" font-size="15" fill="#8b949e">STATUS</text>
+    <line x1="24" y1="54" x2="392" y2="54" stroke="#30363d"/>
+    <text x="24" y="90" class="mono" font-size="18" fill="#e6edf3">worklog-panel</text>
+    <circle cx="306" cy="84" r="5" fill="#3fb950" class="pulse"/>
+    <text x="320" y="90" class="mono" font-size="18" fill="#3fb950">active</text>
+    <text x="24" y="126" class="mono" font-size="18" fill="#e6edf3">server-hub</text>
+    <circle cx="306" cy="120" r="5" fill="#3fb950" class="pulse"/>
+    <text x="320" y="126" class="mono" font-size="18" fill="#3fb950">active</text>
+  </g>
+</svg>
