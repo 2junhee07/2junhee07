@@ -5,7 +5,7 @@
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,swift,js,electron,html,css,linux,docker,bash&perline=9" alt="Go, Swift, JavaScript, Electron, HTML, CSS, Linux, Docker, Bash">
+  <img src="https://skillicons.dev/icons?i=go,swift,js,py,electron,html,css,linux,docker,bash&perline=10" alt="Go, Swift, JavaScript, Python, Electron, HTML, CSS, Linux, Docker, Bash">
 </p>
 
 ## 🚀 Projects
