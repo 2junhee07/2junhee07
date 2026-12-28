@@ -1,10 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="이준희 — 필요한 도구는 직접 만들어 씁니다">
-</p>
-
-<p align="center">
-  일하다 불편한 게 보이면 직접 도구로 만들어 해결합니다.<br>
-  지금은 <b>업무 기록 앱</b>과 <b>서버 관리 콘솔</b>을 만들고 있어요.
+  <img src="assets/banner.svg" width="100%" alt="이준희">
 </p>
 
 <br>
